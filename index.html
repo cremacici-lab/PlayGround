@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f8f2ed" />
+  <title>Swipe, Style &amp; Date 💗</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#discover" aria-label="Sway home"><span class="brand-mark">s<span>♥</span></span><span class="brand-name">sway<span class="brand-period">.</span><small>little moments, big chemistry</small></span></a>
+      <div class="side-label">YOUR LITTLE WORLD</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="discover"><span class="nav-icon">◉</span><span>Discover</span><kbd>1</kbd></button>
+        <button class="nav-item" data-view="closet"><span class="nav-icon">✳</span><span>My closet</span><kbd>2</kbd></button>
+        <button class="nav-item" data-view="matches"><span class="nav-icon">♡</span><span>Connections</span><span class="nav-count" id="match-count">0</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="streak-card"><span class="streak-spark">✦</span><div><b id="style-points">0</b><small>style points</small></div><span class="streak-flower">✿</span></div>
+        <button class="user-chip" aria-label="Your profile"><span class="user-avatar">M</span><span class="user-info"><b>Mina</b><small>Style daydreamer</small></span><span class="dots">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">s<span>♥</span></span><b>sway.</b></div><div class="day-pill"><span class="sun-icon">☀</span> Saturday, May 18 <span class="pill-dot"></span> The city is yours</div><button class="icon-button" id="sound-toggle" aria-label="Toggle sound" title="Toggle sound">♫</button></header>
+      <section id="discover-view" class="view active-view">
+        <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT CHAPTER</div><h1>A little <em>spark</em> starts here.</h1><p class="heading-sub">Meet someone lovely. Dress for the butterflies.</p></div><div class="daily-note"><span>✦</span><div><b>Today's mood</b><small>Soft plans, golden hour</small></div></div></div>
+        <div class="discover-layout">
+          <div class="deck-column">
+            <div class="deck-meta"><span id="profile-index">01 <i>/</i> 06</span><span class="online-dot"></span><span id="profile-status">FRESH FACE</span><span class="deck-meta-spacer"></span><button class="text-action" id="undo-btn" disabled>↶ Undo</button></div>
+            <article class="profile-card" id="profile-card" aria-label="Dating profile">
+              <div class="profile-art scene-terrace" id="profile-art">
+                <div class="scene-sun"></div><div class="scene-orb orb-one"></div><div class="scene-orb orb-two"></div><div class="scene-plant plant-left">✿</div><div class="scene-plant plant-right">❋</div>
+                <div class="art-tag"><span>✦</span> <span id="vibe-tag">GENTLE SOUL</span></div>
+                <div class="person" id="person"><div class="hair-back"></div><div class="neck"></div><div class="face"><span class="face-blush left"></span><span class="face-blush right"></span><span class="eye left"></span><span class="eye right"></span><span class="nose"></span><span class="mouth"></span></div><div class="hair-fringe"></div><div class="earring">✦</div><div class="torso"><div class="shirt-collar"></div><div class="shirt-detail"></div></div><div class="arm arm-left"></div><div class="arm arm-right"></div><div class="lower-body"></div></div>
+                <div class="art-caption"><span class="photo-count">✧ 01 / 03</span><span class="caption-loc" id="art-location">THE ROOFTOP GARDEN</span></div>
+              </div>
+              <div class="profile-info"><div class="profile-title"><div><h2 id="profile-name">Noah, <span>24</span></h2><p class="profile-location"><span>⌖</span> <span id="profile-location">Brooklyn · 2 miles away</span></p></div><button class="more-button" id="profile-more" aria-label="More about profile">···</button></div><p class="bio" id="profile-bio"></p><div class="interest-list" id="profile-tags"></div></div>
+            </article>
+            <div class="swipe-controls"><button class="swipe-btn pass-btn" id="pass-btn" aria-label="Pass"><span>×</span></button><button class="rewind-btn" id="rewind-btn" aria-label="Undo last swipe">↶</button><button class="swipe-btn like-btn" id="like-btn" aria-label="Like"><span>♥</span></button><button class="super-btn" id="super-btn" aria-label="Send a little note">✧</button></div>
+            <div class="swipe-hint"><span>←</span> not your story <i>·</i> could be something <span>→</span></div>
+          </div>
+          <aside class="date-panel">
+            <div class="panel-topline"><span>THE FIRST DATE</span><span class="panel-heart">♡</span></div>
+            <div class="date-illustration"><div class="date-sun"></div><div class="date-cup">☕</div><div class="date-flower">✿</div><div class="date-spark s1">✦</div><div class="date-spark s2">·</div></div>
+            <div class="date-panel-content"><div class="date-label">THEIR PERFECT PLAN</div><h3 id="date-title">Coffee &amp; a<br/>bookshop wander</h3><p class="date-location"><span>⌖</span> <span id="date-location">Juniper &amp; Ink · Cobble Hill</span></p><div class="date-divider"></div><div class="dress-header"><div><span class="date-label">DRESS THE MOMENT</span><small>Style them for this date</small></div><button class="tiny-arrow" id="open-closet" aria-label="Open closet">↗</button></div><div class="mini-outfits" id="mini-outfits"></div><button class="style-button" id="style-date"><span>✦</span> Style this date <span class="button-arrow">→</span></button><div class="style-footnote"><span>♡</span> Your style tells a story, too.</div></div>
+          </aside>
+        </div>
+        <div class="bottom-message"><span class="message-flower">✿</span><span>There are <b>6 lovely people</b> hoping to meet someone like you.</span><span class="message-sparkle">✦</span></div>
+      </section>
+
+      <section id="closet-view" class="view alternate-view"><div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> YOUR LITTLE WARDROBE</div><h1>Wear your <em>feeling.</em></h1><p class="heading-sub">A few good pieces. A whole lot of you.</p></div><div class="closet-count"><b id="closet-piece-count">06</b><span>thoughtful<br/>little pieces</span></div></div><div class="closet-layout"><div class="closet-preview"><div class="preview-scene"><div class="preview-glow"></div><div class="preview-person person-outfit-0" id="closet-person"><div class="preview-hair"></div><div class="preview-face"><i></i><i></i><span></span></div><div class="preview-neck"></div><div class="preview-top"></div><div class="preview-arm left"></div><div class="preview-arm right"></div><div class="preview-bottom"></div><div class="preview-leg left"></div><div class="preview-leg right"></div><div class="preview-shoe left"></div><div class="preview-shoe right"></div><div class="preview-bag">♡</div></div><span class="preview-caption">A LITTLE LOOK FOR A BIG FEELING</span></div><div class="preview-selected"><span class="color-dot" id="selected-color-dot"></span><div><b id="selected-outfit-name">Sunday in bloom</b><small id="selected-outfit-type">Romantic · Easy</small></div><span class="selected-check">✓</span></div></div><div class="wardrobe-content"><div class="wardrobe-tabs"><button class="wardrobe-tab active" data-category="all">All pieces <span>6</span></button><button class="wardrobe-tab" data-category="tops">Tops</button><button class="wardrobe-tab" data-category="bottoms">Bottoms</button><button class="wardrobe-tab" data-category="extras">Finishing touches</button></div><div class="closet-intro"><span>YOUR LITTLE EDIT</span><span>✧ mix, match &amp; make it yours</span></div><div class="outfit-grid" id="outfit-grid"></div><button class="style-button closet-style" id="closet-style"><span>✦</span> Wear this on a date <span class="button-arrow">→</span></button><p class="closet-tip">Good style isn't about rules. It's about feeling like <em>you.</em></p></div></div></section>
+
+      <section id="matches-view" class="view alternate-view"><div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> THE BEGINNING OF SOMETHING</div><h1>Your <em>people.</em></h1><p class="heading-sub">Sweet little sparks, waiting to unfold.</p></div><div class="match-total"><span>♡</span><div><b id="match-total-number">0</b><small>mutual sparks</small></div></div></div><div class="connections-content"><div id="matches-list" class="matches-list"></div><div class="connections-note"><span>✿</span><div><b>No rush, no rules.</b><p>Real connections start with being yourself. Keep discovering and see where a little spark takes you.</p></div></div></div></section>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation"><button class="mobile-nav-item active" data-view="discover"><span>◉</span><small>Discover</small></button><button class="mobile-nav-item" data-view="closet"><span>✳</span><small>My closet</small></button><button class="mobile-nav-item" data-view="matches"><span>♡</span><small>People</small><i id="mobile-match-count">0</i></button></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true"><div class="modal" id="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modal-close" aria-label="Close">×</button><div id="modal-content"></div></div></div>
+  <script src="game.js"></script>
+</body>
+</html>
